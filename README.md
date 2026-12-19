@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/martand0007/leetcode-solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1563-stone-game-v](https://github.com/martand0007/leetcode-solutions/tree/master/1563-stone-game-v) |
 | [1872-stone-game-viii](https://github.com/martand0007/leetcode-solutions/tree/master/1872-stone-game-viii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/martand0007/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/martand0007/leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2029-stone-game-ix](https://github.com/martand0007/leetcode-solutions/tree/master/2029-stone-game-ix) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/martand0007/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/martand0007/leetcode-solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/martand0007/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/martand0007/leetcode-solutions/tree/master/1927-sum-game) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/martand0007/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/martand0007/leetcode-solutions/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2301-match-substring-after-replacement](https://github.com/martand0007/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/martand0007/leetcode-solutions/tree/master/2409-count-days-spent-together) |
@@ -360,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/martand0007/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/martand0007/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/martand0007/leetcode-solutions/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3884-first-matching-character-from-both-ends](https://github.com/martand0007/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/martand0007/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
