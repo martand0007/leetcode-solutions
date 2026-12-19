@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/martand0007/leetcode-solutions/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/martand0007/leetcode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0486-predict-the-winner](https://github.com/martand0007/leetcode-solutions/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/martand0007/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
@@ -252,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/martand0007/leetcode-solutions/tree/master/0001-two-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/martand0007/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/martand0007/leetcode-solutions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2295-replace-elements-in-an-array](https://github.com/martand0007/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
